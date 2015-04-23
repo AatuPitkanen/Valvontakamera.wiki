@@ -45,8 +45,8 @@ Making the email functionality took the most time from single tasks of this proj
  (HC-SR501) PIR infrared motion sensor was used for motion detection in this system. It was ordered from www.modmypi.com with price 2.99£. From screws in picture (2) you can adjust the sensitivity and detection range of the sensor between five and seven meters.  Red wire goes to PIR-VCC (3-5VDC in), Brow wire in the middle is PIR-OUT digital output and black wire is for ground (PIR-GND).
 
 
-![](http://student.labranet.jamk.fi/~G3315/Camera/IO.jpg)
-![](http://student.labranet.jamk.fi/~G3315/Camera/IO2.jpg)
+![](http://student.labranet.jamk.fi/~G3315/Camera/IO.jpg) ![](http://student.labranet.jamk.fi/~G3315/Camera/IO2.jpg)
+
 
 From pictures (3) and (4) you can see which io-pins you need to connect your PIR-sensor in order for this camera system to work. Sensor was configured and tested using code in picture (5). When the sensor detects movement, console prints out ”Motion detected!” and sleeps for one second before it activating again. Sleep is just for debugging so the console will not get spammed full of “Motion detected” messages.
 (5) 
