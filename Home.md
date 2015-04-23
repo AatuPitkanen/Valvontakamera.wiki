@@ -38,8 +38,8 @@ Making the email functionality took the most time from single tasks of this proj
 • Sensing Angle: 100° Cone
 • Range 5m - 7m
 
-![](http://student.labranet.jamk.fi/~G3315/Camera/PIR.jpg)
-![](http://student.labranet.jamk.fi/~G3315/Camera/PIR2.jpg)
+![](http://student.labranet.jamk.fi/~G3315/Camera/PIR.JPG)
+![](http://student.labranet.jamk.fi/~G3315/Camera/PIR2.JPG)
 
 
  (HC-SR501) PIR infrared motion sensor was used for motion detection in this system. It was ordered from www.modmypi.com with price 2.99£. From screws in picture (2) you can adjust the sensitivity and detection range of the sensor between five and seven meters.  Red wire goes to PIR-VCC (3-5VDC in), Brow wire in the middle is PIR-OUT digital output and black wire is for ground (PIR-GND).
