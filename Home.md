@@ -29,23 +29,24 @@ Making the email functionality took the most time from single tasks of this proj
 3.	PIR infrared motion sensor (HC-SR501)
 # Technical details :
 
-•	Input Voltage: 4.5V - 20V
-•	Current Draw: <50µA
-•	Digital Output: 3.3V (High)
-•	Digital Output: 0V (Low)
-•	Working Temperature: -15°C to 70°C
-•	Delay Time: 0.5 - 200 Seconds
-•	Sensing Angle: 100° Cone
-•	Range 5m - 7m
+• Input Voltage: 4.5V - 20V
+• Current Draw: <50µA
+• Digital Output: 3.3V (High)
+• Digital Output: 0V (Low)
+• Working Temperature: -15°C to 70°C
+• Delay Time: 0.5 - 200 Seconds
+• Sensing Angle: 100° Cone
+• Range 5m - 7m
 
-(1) (2)  
+![](http://student.labranet.jamk.fi/~G3315/Camera/PIR.jpg)
+![](http://student.labranet.jamk.fi/~G3315/Camera/PIR2.jpg)
 
 
  (HC-SR501) PIR infrared motion sensor was used for motion detection in this system. It was ordered from www.modmypi.com with price 2.99£. From screws in picture (2) you can adjust the sensitivity and detection range of the sensor between five and seven meters.  Red wire goes to PIR-VCC (3-5VDC in), Brow wire in the middle is PIR-OUT digital output and black wire is for ground (PIR-GND).
 
 
-(3)  (4)  
 ![](http://student.labranet.jamk.fi/~G3315/Camera/IO.jpg)
+![](http://student.labranet.jamk.fi/~G3315/Camera/IO2.jpg)
 
 From pictures (3) and (4) you can see which io-pins you need to connect your PIR-sensor in order for this camera system to work. Sensor was configured and tested using code in picture (5). When the sensor detects movement, console prints out ”Motion detected!” and sleeps for one second before it activating again. Sleep is just for debugging so the console will not get spammed full of “Motion detected” messages.
 (5) 
