@@ -15,11 +15,11 @@ Aatu Pitkänen G3315
 Goal of this project was to make Wildlife/security camera with Raspberry pi and PiNoir infrared camera. According to the original plan, camera was supposed to have switch that would change between video recording and picture taking. Also automatic sending of the recorded footage to my email was part of the original plan. However I abandoned idea of the switch around February and decided to make this project more mobile. In the current version you can choose if you want raspberry to send you email with the footage, live stream video over network or just save the footage on your MicroSD card.
 
 # Flowchart
-  
+  ![](http://student.labranet.jamk.fi/~G3315/Camera/FlowChart.JPG)
 # Time usage
 Making the email functionality took the most time from single tasks of this project. This was one man project so dividing responsibilities was not an issue.
-Gantchart
- 
+# Gantchart
+ ![](http://student.labranet.jamk.fi/~G3315/Camera/Gant.JPG)
 
  
 
@@ -45,7 +45,7 @@ Gantchart
 
 
 (3)  (4)  
-
+![](http://student.labranet.jamk.fi/~G3315/Camera/IO.jpg)
 
 From pictures (3) and (4) you can see which io-pins you need to connect your PIR-sensor in order for this camera system to work. Sensor was configured and tested using code in picture (5). When the sensor detects movement, console prints out ”Motion detected!” and sleeps for one second before it activating again. Sleep is just for debugging so the console will not get spammed full of “Motion detected” messages.
 (5) 
