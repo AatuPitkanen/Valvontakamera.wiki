@@ -1,6 +1,6 @@
-Programming of embedded systems
+# Programming of embedded systems
 
-Final Documentation
+## Final Documentation
 
 IIO17000 
 
@@ -11,23 +11,23 @@ Aatu Pitkänen G3315
 
 
  
-Project description
+# Project description
 Goal of this project was to make Wildlife/security camera with Raspberry pi and PiNoir infrared camera. According to the original plan, camera was supposed to have switch that would change between video recording and picture taking. Also automatic sending of the recorded footage to my email was part of the original plan. However I abandoned idea of the switch around February and decided to make this project more mobile. In the current version you can choose if you want raspberry to send you email with the footage, live stream video over network or just save the footage on your MicroSD card.
 
-Flowchart
+# Flowchart
   
-Time usage
+# Time usage
 Making the email functionality took the most time from single tasks of this project. This was one man project so dividing responsibilities was not an issue.
 Gantchart
  
 
  
 
-Hardware and setup
+# Hardware and setup
 1.	Raspberrypi model B+
 2.	PiNoir infrared camera
 3.	PIR infrared motion sensor (HC-SR501)
-Technical details :
+# Technical details :
 
 •	Input Voltage: 4.5V - 20V
 •	Current Draw: <50µA
@@ -50,7 +50,7 @@ Technical details :
 From pictures (3) and (4) you can see which io-pins you need to connect your PIR-sensor in order for this camera system to work. Sensor was configured and tested using code in picture (5). When the sensor detects movement, console prints out ”Motion detected!” and sleeps for one second before it activating again. Sleep is just for debugging so the console will not get spammed full of “Motion detected” messages.
 (5) 
 
-Software and setup
+# Software and setup
 Project code was written in python. I made several different functionalities for the camera. First I made simple video and picture taking to raspberrys sd-memory.  Next step was to research how to make program that sends email to me after it has taken new picture/video.
  (6) 
 With above code camera starts recording when sensor detects movement and records for 30 seconds. After recording is done it sends the recorded file to my email as an attachment. This version uses Googles smtp mail server for email handling. Thing that limits this email functionality the most is the size of the email attachment which cannot be bigger than 20mb when using gmail. You can send longer videos by cutting down the quality (line 15) and/or reducing recorded frames per second (camera.framerate = 20).
@@ -64,7 +64,7 @@ Code (7) is for server side where you can watch the video stream and code (8) is
 https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
  
-Instructions
+# Instructions
 
 Download/copy the gui.py file to your Raspberry or clone my repository: 
 git clone https://github.com/AatuPitkanen/Valvontakamera.git
@@ -76,6 +76,6 @@ in order for streaming to work get StreamServer folder from my repo to your wind
  
 
 
-Conclusions
+# Conclusions
 
 I’m planning on buying Raspberry Pi 2 and probably developing this further as a hobby and for my own purposes. System would still need some kind of battery if I want to use it some place without power grid. Also code and the graphical user interface needs some perfecting for flawless user experience.
