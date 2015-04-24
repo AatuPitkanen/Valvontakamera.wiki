@@ -21,7 +21,7 @@ Goal of this project was to make Wildlife/security camera with Raspberry pi and 
  
 
 # Hardware and setup
-#### 1.	Raspberrypi model B+
+#### 1.	Raspberry pi model B+
 #### 2.	PiNoir infrared camera
 #### 3.	PIR infrared motion sensor (HC-SR501)
 
