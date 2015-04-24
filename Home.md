@@ -50,7 +50,7 @@ _above pictures from modmypi.com_
 
 
 From pictures (3) and (4) you can see which io-pins you need to connect your PIR-sensor in order for this camera system to work. Sensor was configured and tested using code in picture (5). When the sensor detects movement, console prints out ”Motion detected!” and sleeps for one second before it activating again. Sleep is just for debugging so the console will not get spammed full of “Motion detected” messages.
-(5) 
+![](http://student.labranet.jamk.fi/~G3315/Camera/testi.jpg)(5) 
 
 # Software and setup
 Project code was written in python. I made several different functionalities for the camera. First I made simple video and picture taking to raspberrys sd-memory.  Next step was to research how to make program that sends email to me after it has taken new picture/video.
