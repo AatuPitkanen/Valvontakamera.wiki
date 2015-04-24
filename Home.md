@@ -54,7 +54,9 @@ From pictures (3) and (4) you can see which io-pins you need to connect your PIR
 
 # Software and setup
 Project code was written in python. I made several different functionalities for the camera. First I made simple video and picture taking to raspberrys sd-memory.  Next step was to research how to make program that sends email to me after it has taken new picture/video.
- (6) 
+
+![](http://student.labranet.jamk.fi/~G3315/Camera/email.jpg)
+
 With above code camera starts recording when sensor detects movement and records for 30 seconds. After recording is done it sends the recorded file to my email as an attachment. This version uses Googles smtp mail server for email handling. Thing that limits this email functionality the most is the size of the email attachment which cannot be bigger than 20mb when using gmail. You can send longer videos by cutting down the quality (line 15) and/or reducing recorded frames per second (camera.framerate = 20).
 You can use this code by replacing sender/receivers on line 25/26 and username/password in lines 35/36 with your own. Email sending doesn’t work on JAMK school network since the ports have been blocked there.
 
