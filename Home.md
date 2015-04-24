@@ -23,11 +23,11 @@ Making the email functionality took the most time from single tasks of this proj
  
 
 # Hardware and setup
-1.	Raspberrypi model B+
-2.	PiNoir infrared camera
-3.	PIR infrared motion sensor (HC-SR501)
+## 1.	Raspberrypi model B+
+## 2.	PiNoir infrared camera
+## 3.	PIR infrared motion sensor (HC-SR501)
 
-## Technical details:
+### Technical details:
 
 * Input Voltage: 4.5V - 20V
 * Current Draw: <50µA
