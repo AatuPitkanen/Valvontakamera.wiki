@@ -81,7 +81,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 **_sudo python gui.py_**
 
-' in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+* in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
  
 
 
