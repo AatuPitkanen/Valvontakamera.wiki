@@ -69,16 +69,16 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
  
 # Instructions
 
-All of the Python files can be found here:
-https://github.com/AatuPitkanen/Valvontakamera
+* All of the Python files can be found here:
+_https://github.com/AatuPitkanen/Valvontakamera_
 
-Download/copy the gui.py file to your Raspberry or clone my repository: 
-git clone https://github.com/AatuPitkanen/Valvontakamera.git
+* Download/copy the gui.py file to your Raspberry or clone my repository: 
+_git clone https://github.com/AatuPitkanen/Valvontakamera.git_
 
-You need to have root rights since the program uses system calls. to run the program on raspberry go to the folder where gui.py is located and write following command on console:
-sudo python gui.py
+* You need to have root rights since the program uses system calls. to run the program on raspberry go to the folder where gui.py is located and write following command on console:
+_sudo python gui.py_
 
-in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+' in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
  
 
 
