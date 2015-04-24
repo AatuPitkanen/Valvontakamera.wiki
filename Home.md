@@ -100,5 +100,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 
 # Conclusions
-
-I’m planning on buying Raspberry Pi 2 and probably developing this further as a hobby and for my own purposes. System would still need some kind of battery if I want to use it some place without power grid. Also code and the graphical user interface needs some perfecting for flawless user experience.
+* I might keep developing this as a hobby for my own purposes.
+* Everything works as intended
+* System would still need some kind of battery if I want to use it some place without power grid. 
+* Graphical UI could need some improvement
