@@ -76,7 +76,9 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 ![](http://student.labranet.jamk.fi/~G3315/Camera/UI.jpg)
 # Issues
 * Gmail blocked my app as unknown source
+  * Solution: Change google account settings
 * I'm using websockets for Streaming functionality and it doesn't work on JAMK network (ports blocked?)
+  * Solution: ??
 * Same thing with email sending
 
 # Instructions
