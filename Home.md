@@ -10,7 +10,7 @@
 
  
 # Project description
-Goal of this project was to make Wildlife/security camera with Raspberry pi and PiNoir infrared camera. According to the original plan, camera was supposed to have switch that would change between video recording and picture taking. Also automatic sending of the recorded footage to my email was part of the original plan. However I abandoned idea of the switch around February and decided to make this project more mobile. In the current version you can choose if you want raspberry to send you email with the footage, live stream video over network or just save the footage on your MicroSD card.
+Goal of this project was to make Wildlife camera with Raspberry pi and PiNoir infrared camera. According to the original plan, camera was supposed to have switch that would change between video recording and picture taking. Also automatic sending of the recorded footage to my email was part of the original plan. However I abandoned idea of the switch around February and decided to make this project more mobile. In the current version you can choose if you want raspberry to send you email with the footage, live stream video over network or just save the footage on your MicroSD card.
 
 # Flowchart
   ![](http://student.labranet.jamk.fi/~G3315/Camera/FlowChart.JPG)
