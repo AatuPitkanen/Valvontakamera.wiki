@@ -52,6 +52,7 @@ From above picture you can see which io-pins you need to connect your PIR-sensor
 
 # Software
 * Python 2.7
+* * asd
 Project code was written in python. I made several different functionalities for the camera. First I made simple video and picture taking to raspberrys sd-memory.  Next step was to research how to make program that sends email to me after it has taken new picture/video.
 
 ![](http://student.labranet.jamk.fi/~G3315/Camera/email.jpg)
