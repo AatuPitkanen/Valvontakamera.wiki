@@ -14,8 +14,7 @@ Goal of this project was to make Wildlife/security camera with Raspberry pi and 
 
 # Flowchart
   ![](http://student.labranet.jamk.fi/~G3315/Camera/FlowChart.JPG)
-# Time usage
-Making the email functionality took the most time from single tasks of this project. This was one man project so dividing responsibilities was not an issue.
+
 # Gantchart
  ![](http://student.labranet.jamk.fi/~G3315/Camera/Gant.JPG)
 
