@@ -61,9 +61,9 @@ With above code camera starts recording when sensor detects movement and records
 You can use this code by replacing sender/receivers on line 25/26 and username/password in lines 35/36 with your own. Email sending doesn’t work on JAMK school network since the ports have been blocked there.
 
 I made two sides for streaming functionality, server side which runs on windows and plays the received video stream with VLC-player.  You need to tell exact path of your VLC-player in order for this to work on windows. I recommend NOT to install it on path name that has white spaces in it for example (“Program files”) since it causes problems when my script tries to launch it from the cmd line. 
-(7) 
+(7) ![](http://student.labranet.jamk.fi/~G3315/Camera/server.jpg)
 
-(8)  
+(8)  ![](http://student.labranet.jamk.fi/~G3315/Camera/client.jpg)
 Code (7) is for server side where you can watch the video stream and code (8) is raspberrys side. If server side and raspberry pi are not in the same network you need to replace socket.gethostname() in both files with ip address of the Stream server in this case you need to start StreamServer from StreamServer.py file instead of exe since the changes won’t take place in the exe file.  Value in camera.wait_recording is the streaming time in seconds. Stream server in windows needs to be started before the raspberry side. I made .exe file for the server so you can start it on windows with just one double click. The main program script in Raspberry needs to be started from console but it has a simple graphical user interface and all of the functions combined and working. Main program can be found here:
 https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 ![](http://student.labranet.jamk.fi/~G3315/Camera/UI.jpg)
