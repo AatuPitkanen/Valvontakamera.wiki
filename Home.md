@@ -1,6 +1,6 @@
 # Programming of embedded systems
 
-# Final Documentation
+# Wildlife / security camera
 
 #### IIO17000 
 
