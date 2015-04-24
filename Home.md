@@ -51,8 +51,15 @@ From above picture you can see which io-pins you need to connect your PIR-sensor
 ![](http://student.labranet.jamk.fi/~G3315/Camera/testi.jpg)(5) 
 
 # Software
-* Python 2.7
-* * asd
+* Python 2.7 imports
+  * from Tkinter import *
+  * time
+  * picamera
+  * RPi.GPIO as GPIO
+  * socket
+  * smtplib
+  * email.mime <br>
+
 Project code was written in python. I made several different functionalities for the camera. First I made simple video and picture taking to raspberrys sd-memory.  Next step was to research how to make program that sends email to me after it has taken new picture/video.
 
 ![](http://student.labranet.jamk.fi/~G3315/Camera/email.jpg)
