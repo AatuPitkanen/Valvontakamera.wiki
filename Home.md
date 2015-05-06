@@ -83,26 +83,26 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 # Instructions
 
- All of the Python files can be found here:
+##### All of the Python files can be found here:
 
 **_https://github.com/AatuPitkanen/Valvontakamera_**
 
- Download/copy the gui.py file to your Raspberry or clone my repository:
+##### Download/copy the gui.py file to your Raspberry or clone my repository:
 
-**_git clone https://github.com/AatuPitkanen/Valvontakamera.git_**
-####  Open Linux terminal (LxTerminal)
+_git clone https://github.com/AatuPitkanen/Valvontakamera.git_
+#####  Open Linux terminal (LxTerminal)
 
-####  Go to the folder where gui.py is located: (For example Desktop)
+#####  Go to the folder where gui.py is located: (For example Desktop)
 
-**_cd Desktop_** 
+_cd Desktop_
 
-####  Run program:
+#####  Run program:
 
-**_sudo python gui.py_**
+_sudo python gui.py_
 
-####  Enter your email address and password for your email (Gmail)
-####  Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
-####  in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+#####  Enter your email address and password for your email (Gmail)
+#####  Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
+#####  in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
  
 
 
