@@ -82,7 +82,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
-
+##### You may have to install some missing libraries (console will tell you exact command wget ... when you try to launch program)
 ##### All of the Python files can be found here:
 
 **_https://github.com/AatuPitkanen/Valvontakamera_**
