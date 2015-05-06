@@ -82,7 +82,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
-##### You may have to install some missing libraries (console will tell you exact command wget ... when you try to launch program)
+
 ##### All of the Python files can be found here:
 
 **_https://github.com/AatuPitkanen/Valvontakamera_**
@@ -100,6 +100,7 @@ _cd Desktop_
 
 _sudo python gui.py_
 
+You may need to install some missing libraries (console will tell you exact command wget ... when you try to launch program)
 #####  Enter your email address and password for your email (Gmail)
 #####  Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
 #####  in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.py from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
