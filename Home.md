@@ -83,11 +83,11 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 # Instructions
 
-#### All of the Python files can be found here:
+ All of the Python files can be found here:
 
 **_https://github.com/AatuPitkanen/Valvontakamera_**
 
-#### Download/copy the gui.py file to your Raspberry or clone my repository:
+ Download/copy the gui.py file to your Raspberry or clone my repository:
 
 **_git clone https://github.com/AatuPitkanen/Valvontakamera.git_**
 ####  Open Linux terminal (LxTerminal)
