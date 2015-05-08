@@ -82,7 +82,8 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
-
+##### wifi config --> scan --> double click your wifi -->PSK = wifi your password --> connect
+##### make folder on your desktop called: camera
 ##### All of the Python files can be found here:
 
 **_https://github.com/AatuPitkanen/Valvontakamera_**
