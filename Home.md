@@ -97,6 +97,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * enter password you want to use
 * install vncserver(viever) for windows
 * open ultraVNCviewer in windows --> enter raspberry pis ip address and port default port 1 for example (192.168.0.10:1) --> click connect --> give password you set earlier
+
 ##### 6. Go to the folder where gui.py is located: (For example Desktop)
 * _cd Desktop_
 
