@@ -90,19 +90,28 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 ##### 3. make folder on your desktop called: camera
 ##### 4. Open Linux terminal (LxTerminal)
-##### 5. Go to the folder where gui.py is located: (For example Desktop)
+##### 5. Do this if you want to control camera remotely (from another pc). otherwise skip to part 6
+* sudo apt-get install tightvncserver
+* (wait for the install)
+* vncserver
+* enter password you want to use
+* install vncserver(viever) for windows
+* open ultraVNCviewer in windows --> enter raspberry pis ip address and port default port 1 for example (192.168.0.10:1) --> click connect --> give password you set earlier
+##### 6. Go to the folder where gui.py is located: (For example Desktop)
 * _cd Desktop_
 
-##### 6 Run program:
+##### 7. Run program:
 * _sudo python gui.py_
 
 You may need to install some missing libraries (console will tell you exact command "wget ..." when you try to launch the program)
 
-##### 7. Enter your email address and password for your email (Camera uses this to send email, can be same as receiver use Gmail address)
-##### 8. Enter receiver email address
-##### 9. Enter stream host name and port 8000 if you want to use live streaming
-##### 10. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
+##### 8. Enter your email address and password for your email (Camera uses this to send email, can be same as receiver use Gmail address)
+##### 9. Enter receiver email address
+##### 10. Enter stream host name and port 8000 if you want to use live streaming
+##### 11. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
 #####  get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+
+
  
 # Conclusions
 * I might keep developing this as a hobby for my own purposes.
