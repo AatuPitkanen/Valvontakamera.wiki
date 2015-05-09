@@ -82,33 +82,24 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
-##### wifi config --> scan --> double click your wifi -->PSK = wifi your password --> connect
-##### make folder on your desktop called: camera
 ##### All of the Python files can be found here:
-
 **_https://github.com/AatuPitkanen/Valvontakamera_**
-
 ##### Download/copy the gui.py file to your Raspberry or clone my repository: 
-
 _git clone https://github.com/AatuPitkanen/Valvontakamera.git_
+##### make folder on your desktop called: camera
 #####  Open Linux terminal (LxTerminal)
-
 #####  Go to the folder where gui.py is located: (For example Desktop)
-
 _cd Desktop_
-
 #####  Run program:
-
 _sudo python gui.py_
-
 You may need to install some missing libraries (console will tell you exact command "wget ..." when you try to launch the program)
+
 #####  Enter your email address and password for your email (Gmail)
 #####  Enter receiver email address
+#####  Enter stream host name and port 8000 if you want to use live streaming
 #####  Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
-#####  in order for streaming to work get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+#####  get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
  
-
-
 # Conclusions
 * I might keep developing this as a hobby for my own purposes.
 * Everything works as intended
