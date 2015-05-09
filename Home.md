@@ -82,6 +82,8 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
+##### Setting up wifi: 
+* go to raspberry Desktop --> click wifi config --> Scan --> Double click your wifi --> Enter your wifi password (PSK = password) --> add --> connect
 ##### 1. All of the Python files can be found here:
 **_https://github.com/AatuPitkanen/Valvontakamera_**
 ##### 2. Download/copy the gui.py file to your Raspberry
