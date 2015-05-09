@@ -88,7 +88,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 ##### 1. All of the Python files can be found here:
 **_https://github.com/AatuPitkanen/Valvontakamera_**
 ##### 2. Download/copy the gui.py file to your Raspberry
-##### (2.)OR clone my repository: 
+##### 2. OR clone my repository: 
 * _git clone https://github.com/AatuPitkanen/Valvontakamera.git_
 
 ##### 3. make folder on your desktop called: camera
