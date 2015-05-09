@@ -98,7 +98,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 You may need to install some missing libraries (console will tell you exact command "wget ..." when you try to launch the program)
 
-##### 7. Enter your email address and password for your email (Gmail)
+##### 7. Enter your email address and password for your email (Camera uses this to send email, can be same as receiver use Gmail address)
 ##### 8. Enter receiver email address
 ##### 9. Enter stream host name and port 8000 if you want to use live streaming
 ##### 10. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
