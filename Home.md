@@ -73,10 +73,11 @@ I made two sides for streaming functionality, server side which runs on windows 
 
 Code (7) is for server side where you can watch the video stream and code (8) is raspberrys side. If server side and raspberry pi are not in the same network you need to replace socket.gethostname() in both files with ip address of the Stream server in this case you need to start StreamServer from StreamServer.py file instead of exe since the changes won’t take place in the exe file.  Value in camera.wait_recording is the streaming time in seconds. Stream server in windows needs to be started before the raspberry side. I made .exe file for the server so you can start it on windows with just one double click. The main program script in Raspberry needs to be started from console but it has a simple graphical user interface and all of the functions combined and working. Main program can be found here:
 https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
-
+![](http://student.labranet.jamk.fi/~G3315/Camera/UI.jpg)
 # Issues
 * Gmail blocked my app as unknown source
-  * Solution: Change google account security settings
+  * Solution: Change google account security settings 
+![]http://student.labranet.jamk.fi/~G3315/Camera/googlesecurity.JPG)
 * I'm using websockets for Streaming functionality and it doesn't work on JAMK network (ports blocked?)
   * Solution: ??
 * Same thing with email sending
@@ -114,6 +115,7 @@ You may need to install some missing libraries (console will tell you exact comm
 ##### 10. Enter stream host name and port 8000 if you want to use live streaming
 ##### 11. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
 #####  get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
+![](http://student.labranet.jamk.fi/~G3315/Camera/hostname.JPG)
 
 
  
