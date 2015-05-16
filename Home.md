@@ -116,6 +116,8 @@ You may need to install some missing libraries (console will tell you exact comm
 ##### 11. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
 #####  get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
 
+You can find your hostname in windows cmdline:
+* ipconfig -all
 ![](http://student.labranet.jamk.fi/~G3315/Camera/hostname.JPG)
 
 
