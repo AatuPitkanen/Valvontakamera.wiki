@@ -83,6 +83,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 * Same thing with email sending
 
 # Instructions
+### First time
 ##### Setting up wifi: 
 * go to raspberry Desktop --> click wifi config --> Scan --> Double click your wifi --> Enter your wifi password (PSK = password) --> add --> connect
 
@@ -110,12 +111,16 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 
 You may need to install some missing libraries (console will tell you exact command "wget ..." when you try to launch the program)
 
-##### 8. Enter your email address and password for your email (Camera uses this to send email, can be same as receiver use Gmail address)
-##### 9. Enter receiver email address
+##### 8. Enter your email address and password for your email and receiver (Camera uses this to send email, can be same as receiver use Gmail address)
 ##### 10. Enter stream host name and port 8000 if you want to use live streaming
 ##### 11. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
-#####  get StreamServer folder from my repo to your windows and start StreamServer.exe from dist folder. Run the exe and then click “Start stream” button from raspberry ui.
-
+#####  get dist folder from my repo to your windows and start StreamServer.exe from dist folder. First textbox is for stream hostname/address and second one is for port. Recommended 0.0.0.0 and 8000, listens to all connections. --> listen to stream and find your VLC player exe.
+Finally click “Start stream” button from raspberry ui.
+### Coming back 
+##### Start pi
+##### open linux console and give following command:
+##### vncserver
+##### Connect to pi from another pc with vncviever
 You can find your hostname in windows cmdline:
 * ipconfig -all
 ![](http://student.labranet.jamk.fi/~G3315/Camera/hostname.JPG)
