@@ -93,7 +93,7 @@ https://github.com/AatuPitkanen/Valvontakamera/blob/master/gui.py
 #####    OR clone my repository: 
 * _git clone https://github.com/AatuPitkanen/Valvontakamera.git_
 
-##### 3. make folder on your desktop called: camera
+##### 3. make folder on your desktop called: camera (all videos and pictures will be saved here)
 ##### 4. Open Linux terminal (LxTerminal)
 ##### 5. Do this if you want to control camera remotely (from another pc). otherwise skip to part 6
 * sudo apt-get install tightvncserver
