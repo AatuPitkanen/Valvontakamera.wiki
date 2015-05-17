@@ -116,16 +116,14 @@ You may need to install some missing libraries (console will tell you exact comm
 ##### 11. Choose Which property you want to use (Record video, take pictures, Record video and send it as email attachment etc.)
 #####  get dist folder from my repo to your windows and start StreamServer.exe from dist folder. First textbox is for stream hostname/address and second one is for port. Recommended 0.0.0.0 and 8000, listens to all connections. --> listen to stream and find your VLC player exe.
 Finally click “Start stream” button from raspberry ui.
+You can find your hostname in windows cmdline:
+* ipconfig -all
+![](http://student.labranet.jamk.fi/~G3315/Camera/hostname.JPG)
 ### Coming back 
 ##### Start pi
 ##### open linux console and give following command:
 ##### vncserver
 ##### Connect to pi from another pc with vncviever
-You can find your hostname in windows cmdline:
-* ipconfig -all
-![](http://student.labranet.jamk.fi/~G3315/Camera/hostname.JPG)
-
-
  
 # Conclusions
 * I might keep developing this as a hobby for my own purposes.
