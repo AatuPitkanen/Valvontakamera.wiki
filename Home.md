@@ -124,7 +124,8 @@ You can find your hostname in windows cmdline:
 
 ### Coming back 
 ##### Start pi
-##### give following command: 
+##### give following command:
+
 * vncserver
 ##### Connect to pi from another pc with ULTRA VNCviever
  
