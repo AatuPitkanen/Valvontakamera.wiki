@@ -130,7 +130,6 @@ You can find your hostname in windows cmdline:
 ##### Connect to pi from another pc with ULTRA VNCviever
  
 # Conclusions
-* I might keep developing this as a hobby for my own purposes.
-* Everything works as intended
+* VNCServer is missing auto start.
+* Everything works as intended.
 * System would still need some kind of battery if I want to use it some place without power grid. 
-* Graphical UI could need some improvement
