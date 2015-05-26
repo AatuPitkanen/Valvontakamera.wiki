@@ -132,4 +132,5 @@ You can find your hostname in windows cmdline:
 # Conclusions
 * VNCServer is missing auto start.
 * Everything works as intended.
-* System would still need some kind of battery if I want to use it some place without power grid. 
+* System would still need some kind of battery if I want to use it in a place without power grid.
+* 
