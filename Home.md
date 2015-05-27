@@ -130,5 +130,5 @@ You can find your hostname in windows cmdline:
 ##### Connect to pi from another pc with ULTRA VNCviever
 
 # Conclusions
-* VNCServer auto start is needed.
+* VNCServer auto star is needed.
 * System would still need some kind of battery if I want to use it in a place without power grid.
