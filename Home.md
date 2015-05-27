@@ -132,3 +132,4 @@ You can find your hostname in windows cmdline:
 # Conclusions
 * VNCServer auto star is needed.
 * System would still need some kind of battery if I want to use it in a place without power grid.
+* 
